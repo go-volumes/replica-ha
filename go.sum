@@ -1,4 +1,4 @@
-github.com/go-volumes/interface v0.1.0 h1:g1kDyDZPu53u+bYbQzANgwxp115mdTJRETVCLoq0378=
-github.com/go-volumes/interface v0.1.0/go.mod h1:W0e4kf6cnBFRtOy/iG5pQVamEX857nlthvA8OGoU+C8=
-github.com/go-volumes/replica v0.0.0-20261102065620-716dbf5b1110 h1:e0FFUGDonuV3zdj+XVP9AKTkJsmeXIkI6WIkiFHJmVw=
-github.com/go-volumes/replica v0.0.0-20261102065620-716dbf5b1110/go.mod h1:IOHqtR4XbjOVCUcxKvz0L5v/uvENjxs5WB3u+a08e2Y=
+github.com/go-volumes/interface v0.2.0 h1:NQRHiwTXbJoqvMUzjrkvqF0AqaeZd4UOivC44hP5FFc=
+github.com/go-volumes/interface v0.2.0/go.mod h1:W0e4kf6cnBFRtOy/iG5pQVamEX857nlthvA8OGoU+C8=
+github.com/go-volumes/replica v0.0.0-20261201164425-00684b7709be h1:1/T4A71iBjkoBr5rvGFaccEYQNbd88COtMM26Y2f/TE=
+github.com/go-volumes/replica v0.0.0-20261201164425-00684b7709be/go.mod h1:ig1QnmIkIYi2lyAZxFWLSIObYfUgHdw5oD5iNGnrdO0=
